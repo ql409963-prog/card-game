@@ -24,3 +24,6 @@
 
 一局约 3–5 分钟；能量与手牌形成取舍：爆发、防守、治疗、燃烧滚雪球四条路线。
 AI 会优先打高价值牌、低血治疗、面对多手牌时叠盾。
+
+![](https://make.fun/badge/best-card-game-20261218-0000.svg) ![](https://make.fun/badge/best-card-game-20261218-0000/ql409963-prog/card-game/rank.svg) ![](https://make.fun/badge/best-card-game-20261218-0000/ql409963-prog/card-game/reward.svg)
+
