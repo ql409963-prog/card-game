@@ -27,3 +27,4 @@ AI 会优先打高价值牌、低血治疗、面对多手牌时叠盾。
 
 ![](https://make.fun/badge/best-card-game-20261218-0000.svg) ![](https://make.fun/badge/best-card-game-20261218-0000/ql409963-prog/card-game/rank.svg) ![](https://make.fun/badge/best-card-game-20261218-0000/ql409963-prog/card-game/reward.svg)
 
+[make.fun 悬赏页面](https://make.fun/bounty/best-card-game-20261218-0000)
